@@ -64,9 +64,6 @@ table.props th{color:var(--muted);font-weight:600}
 .grid-cards a small{color:var(--muted);display:block;margin-top:4px;line-height:1.4}
 .grid-cards a .g{font-size:11px;color:var(--c3);text-transform:uppercase;letter-spacing:.08em}
 .hero{padding:22px 24px;border-radius:16px;background:radial-gradient(1200px 300px at 10% 0%,rgba(76,201,240,.18),transparent),radial-gradient(800px 300px at 90% 100%,rgba(247,37,133,.15),transparent),var(--panel);border:1px solid var(--line)}
-.author{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-.author b{color:var(--text)}
-.footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
 .pager{display:flex;justify-content:space-between;margin-top:40px;gap:12px}
 .pager a{flex:1;max-width:48%;padding:12px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text);background:var(--panel)}
 .pager a:hover{border-color:var(--accent)}
