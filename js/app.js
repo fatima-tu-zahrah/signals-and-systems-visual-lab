@@ -11,7 +11,8 @@
   function home(main) {
     UI.section(main, String.raw`<div class="hero"><h1>Signals &amp; Systems, visually.</h1>
 <p class="lead">Every core idea of an undergraduate Signals &amp; Systems course — from the unit step to the z-transform — as interactive graphs you can drag, slide and animate. Move a slider, watch the math happen.</p>
-<p>Each topic has a short explanation, the key equations, a hands-on lab and a quick self-check. Work top to bottom, or jump to whatever your exam is on.</p></div>`);
+<p>Each topic has a short explanation, the key equations, a hands-on lab and a quick self-check. Work top to bottom, or jump to whatever your exam is on.</p>
+<p class="author">Created by <b>Fatima tu Zahrah</b> — Satellite Communication Systems Intern, <b>SUPARCO</b> Lahore · <a href="https://github.com/fatima-tu-zahrah" target="_blank" rel="noopener">GitHub</a></p></div>`);
     const groups = [...new Set(T.map(t => t.group))];
     groups.forEach(g => {
       UI.section(main, `<h2>${g}</h2>`); const grid = UI.el('div', 'grid-cards');
@@ -35,7 +36,9 @@
     const pg = UI.el('div', 'pager');
     if (i > 0) pg.appendChild(Object.assign(UI.el('a', 'prev', `<small>← Previous</small>${T[i - 1].title}`), { href: '#' + T[i - 1].id }));
     if (i < T.length - 1) pg.appendChild(Object.assign(UI.el('a', 'next', `<small>Next →</small>${T[i + 1].title}`), { href: '#' + T[i + 1].id }));
-    main.appendChild(pg); window.scrollTo(0, 0); document.title = t.title + ' — Signals & Systems Visual Lab';
+    main.appendChild(pg);
+    main.appendChild(UI.el('div', 'footer', 'Signals &amp; Systems Visual Lab · by Fatima tu Zahrah, Satellite Communication Systems Intern, SUPARCO Lahore'));
+    window.scrollTo(0, 0); document.title = t.title + ' — Signals & Systems Visual Lab';
   }
   document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('menuBtn').onclick = () => document.getElementById('sidebar').classList.toggle('open');

@@ -6,6 +6,8 @@ convolutions, Fourier series and aliasing happen in real time.
 
 **▶ Live site:** https://fatima-tu-zahrah.github.io/signals-and-systems-visual-lab/
 
+Created by **Fatima tu Zahrah**, Satellite Communication Systems Intern at **SUPARCO** (Space & Upper Atmosphere Research Commission), Lahore.
+
 No installation, no build step — plain HTML, CSS and JavaScript (KaTeX is bundled for the equations).
 
 ## Topics (27)
